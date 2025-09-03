@@ -1,0 +1,90 @@
+.visualization-container {
+  width: 100%;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.visualization-container h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  text-align: center;
+}
+
+.no-ast-message {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 40px;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+}
+
+.ast-svg {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+}
+
+/* Estilos para os links da árvore */
+.link {
+  fill: none;
+  stroke: #666;
+  stroke-width: 2px;
+}
+
+/* Estilos para os nós da árvore */
+.node-operator {
+  fill: #007bff;
+  stroke: #0056b3;
+  stroke-width: 2px;
+}
+
+.node-unary_operator {
+  fill: #17a2b8;
+  stroke: #138496;
+  stroke-width: 2px;
+}
+
+.node-number {
+  fill: #28a745;
+  stroke: #1e7e34;
+  stroke-width: 2px;
+}
+
+.node-variable {
+  fill: #fd7e14;
+  stroke: #dc6002;
+  stroke-width: 2px;
+}
+
+.node-constant {
+  fill: #6f42c1;
+  stroke: #59359a;
+  stroke-width: 2px;
+}
+
+.node-function {
+  fill: #e83e8c;
+  stroke: #c51162;
+  stroke-width: 2px;
+}
+
+.node-unknown {
+  fill: #6c757d;
+  stroke: #495057;
+  stroke-width: 2px;
+}
+
+/* Efeitos hover */
+.node:hover circle {
+  stroke-width: 3px;
+  filter: brightness(1.1);
+}
+
+.node text {
+  pointer-events: none;
+  font-weight: bold;
+}

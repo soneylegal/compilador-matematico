@@ -1,0 +1,35 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.App-main {
+  display: flex;
+  flex-grow: 1;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Removendo estilos antigos */
+#root, .card, .read-the-docs, .logo {
+  all: unset;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: none;
+  }
+  to {
+    transform: none;
+  }
+}
+
+
